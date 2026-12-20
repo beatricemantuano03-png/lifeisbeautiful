@@ -14,7 +14,7 @@ mostra_canzone: true
 # Codice del modulo Formspree (le lettere dopo /f/ nell'indirizzo che
 # ti dà Formspree, per esempio "xyzabcde"). Serve per ricevere per email
 # i messaggi di "Scrivimi", i commenti e le iscrizioni alla newsletter.
-formspree: ""
+formspree: "xbgyzool"
 
 # Il tuo nome utente PayPal.me (solo il nome, senza link).
 # Finché è vuoto, il riquadro "Offrimi un tè" non compare.
