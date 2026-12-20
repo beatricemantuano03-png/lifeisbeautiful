@@ -40,7 +40,7 @@ mostra_te: true
 </section>
 
 <section class="contenitore blocco">
-  <h2 class="titolo-sezione">La bacheca delle lettere</h2>
+  <h2 class="titolo-sezione">La bacheca degli articoli</h2>
   <div class="griglia-foglietti">
     {% for p in site.posts %}{% include foglietto.html post=p i=forloop.index0 %}{% endfor %}
   </div>
@@ -65,7 +65,7 @@ mostra_te: true
     <div class="cerchio" aria-hidden="true" style="width:10%;aspect-ratio:1/1;background:var(--color-neutral-400);right:14%;top:10%"></div>
     {% if ultima %}
     <a class="nuova-lettera" href="{{ ultima.url | relative_url }}">
-      <span class="occhiello">Nuova lettera</span>
+      <span class="occhiello">Nuovo articolo</span>
       <span class="nuova-lettera-titolo">{{ ultima.title }}</span>
       <span class="piccolo-soft-13">{{ t_ultima.nome }} · {% include minuti.html post=ultima %} min di lettura</span>
     </a>
@@ -78,7 +78,7 @@ mostra_te: true
   <div class="lista-righe">
     {% for p in site.posts offset: 1 limit: 5 %}{% include riga-lettera.html post=p %}{% endfor %}
   </div>
-  <a class="btn btn-ghost tutte" href="{{ '/lettere/' | relative_url }}">Tutte le lettere →</a>
+  <a class="btn btn-ghost tutte" href="{{ '/articoli/' | relative_url }}">Tutti gli articoli →</a>
 </section>
 
 <section class="contenitore blocco">

@@ -4,7 +4,7 @@ layout: default
 {%- assign t = site.data.temi.temi | where: "id", page.tema | first -%}
 {%- capture modulo -%}{% include modulo-attivo.html %}{%- endcapture -%}
 <article class="lettera">
-  <a class="btn btn-ghost indietro" href="{{ '/lettere/' | relative_url }}" data-indietro>← Torna indietro</a>
+  <a class="btn btn-ghost indietro" href="{{ '/articoli/' | relative_url }}" data-indietro>← Torna indietro</a>
 
   <div class="lettera-cover" aria-hidden="true">
     <div class="cerchio" style="width:260px;height:260px;background:{{ t.c1 }};left:-40px;bottom:-110px"></div>
@@ -54,7 +54,7 @@ layout: default
     <form class="commento-modulo" data-modulo action="{{ modulo }}" method="POST"
           data-ok="Grazie! Il tuo commento è arrivato: lo leggo e poi lo pubblico qui.">
       <input type="hidden" name="tipo" value="Commento">
-      <input type="hidden" name="lettera" value="{{ page.title | escape }}">
+      <input type="hidden" name="articolo" value="{{ page.title | escape }}">
       <input type="hidden" name="_subject" value="Nuovo commento a: {{ page.title | escape }}">
       <div class="field"><label for="c-nome">Nome (o soprannome, se preferisci)</label><input class="input" id="c-nome" name="nome" placeholder="Anonimo"></div>
       <div class="field"><label for="c-testo">Il tuo commento</label><textarea class="input" id="c-testo" name="commento" required placeholder="Scrivi con gentilezza, qui siamo al sicuro."></textarea></div>

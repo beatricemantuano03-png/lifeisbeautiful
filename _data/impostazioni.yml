@@ -1,7 +1,7 @@
 # Impostazioni del blog che puoi cambiare quando vuoi.
 
-# Versione della home: "diario" (lista di lettere) oppure "bacheca"
-# (domanda "Come stai, davvero?" + lettere appese come foglietti).
+# Versione della home: "diario" (lista di articoli) oppure "bacheca"
+# (domanda "Come stai, davvero?" + articoli appesi come foglietti).
 home: diario
 
 # Il sito parte in modalità sera? (true = sì, false = no)

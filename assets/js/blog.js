@@ -29,7 +29,7 @@
     });
   }
 
-  // ── "Torna indietro" nelle lettere ──────────────────────────
+  // ── "Torna indietro" negli articoli ──────────────────────────
   var indietro = $('[data-indietro]');
   if (indietro) {
     indietro.addEventListener('click', function (e) {
@@ -63,7 +63,7 @@
         if (ok) n++;
       });
       mesi.forEach(function (m) { m.hidden = !$$('.voce-archivio', m).some(function (v) { return !v.hidden; }); });
-      conta.textContent = n === 1 ? '1 lettera, scritta con cura.' : n + ' lettere, scritte con cura.';
+      conta.textContent = n === 1 ? '1 articolo, scritto con cura.' : n + ' articoli, scritti con cura.';
       vuoto.hidden = n !== 0;
     };
 
@@ -76,7 +76,7 @@
     });
     cerca.addEventListener('input', applica);
 
-    // Arrivando da un tema (lettere/?tema=crescita) il filtro è già scelto
+    // Arrivando da un tema (articoli/?tema=crescita) il filtro è già scelto
     var daUrl = new URLSearchParams(location.search).get('tema');
     var filtroUrl = daUrl && filtri.filter(function (f) { return f.getAttribute('data-filtro') === daUrl; })[0];
     if (filtroUrl) { temaScelto = daUrl; accendi(filtri, filtroUrl); applica(); }

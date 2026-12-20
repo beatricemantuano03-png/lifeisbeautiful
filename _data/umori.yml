@@ -1,5 +1,5 @@
 # I pulsanti "Come stai, davvero?" della home in versione bacheca.
-# temi: le lettere di quali temi consigliare (usa gli id di temi.yml).
+# temi: gli articoli di quali temi consigliare (usa gli id di temi.yml).
 
 umori:
   - id: solo

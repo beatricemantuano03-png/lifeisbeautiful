@@ -23,7 +23,7 @@ Da quel momento ogni messaggio, commento o iscrizione ti arriva per email, con s
 
 Vai su **app.pagescms.org**, entra con il tuo account GitHub e scegli il repository del blog. Vedrai un menu con:
 
-- **Lettere**: scrivi, modifichi o cancelli le lettere come in un editor normale.
+- **Articoli**: scrivi, modifichi o cancelli gli articoli come in un editor normale.
 - **Pagina "Chi sono"**: testo e foto.
 - **Impostazioni del blog**: versione della home, modalità sera, codice Formspree, PayPal.
 - **Pagina "Non sei solo/a"**: numeri e servizi d'aiuto.
@@ -37,7 +37,7 @@ Tutti i file si possono modificare direttamente su GitHub: apri il file e clicca
 
 | Cosa vuoi cambiare | File |
 |---|---|
-| Una lettera | `_posts/` (un file per lettera) |
+| Un articolo | `_posts/` (un file per articolo) |
 | Testo di "Chi sono", foto | `chi-sono.md` |
 | Versione della home, Formspree, PayPal, frase in fondo | `_data/impostazioni.yml` |
 | Numeri d'aiuto e "Tre piccole cose" | `_data/aiuto.yml` |
@@ -48,7 +48,7 @@ Tutti i file si possono modificare direttamente su GitHub: apri il file e clicca
 | Testi fissi della home | `index.html` |
 | Privacy policy | `privacy.md` (**da completare prima di pubblicare**) |
 
-## 5. Scrivere una lettera a mano
+## 5. Scrivere un articolo a mano
 
 Crea un file in `_posts` con il nome `ANNO-MESE-GIORNO-titolo-senza-spazi.md`, per esempio `2027-01-10-un-nuovo-anno.md`. Dentro scrivi:
 
@@ -78,7 +78,7 @@ Altri paragrafi...
 
 ## 6. Approvare un commento
 
-I commenti ti arrivano per email e non compaiono da soli. Quando vuoi pubblicarne uno, apri la lettera (nel pannello trovi "Commenti approvati", oppure nel file la parte in alto) e aggiungi:
+I commenti ti arrivano per email e non compaiono da soli. Quando vuoi pubblicarne uno, apri l'articolo (nel pannello trovi "Commenti approvati", oppure nel file la parte in alto) e aggiungi:
 
 ```
 commenti:
@@ -87,9 +87,9 @@ commenti:
     testo: "Il testo del commento."
 ```
 
-## 7. Le lettere d'esempio
+## 7. Gli articoli d'esempio
 
-Le sei lettere nella cartella `_posts` sono segnaposto. Puoi cancellarle quando hai le tue: il sito ha bisogno di almeno una lettera per la home.
+I sei articoli nella cartella `_posts` sono segnaposto. Puoi cancellarli quando hai i tuoi: il sito ha bisogno di almeno un articolo per la home.
 
 ## 8. Collegare il tuo dominio
 

@@ -1,4 +1,4 @@
-# I temi del blog. Ogni lettera ne ha uno (campo "tema" nell'articolo),
+# I temi del blog. Ogni articolo ne ha uno (campo "tema" nell'articolo),
 # che deve corrispondere a un "id" di questa lista.
 # colore: accent (arancio), accent-2 (salvia) oppure neutral (sabbia)
 
