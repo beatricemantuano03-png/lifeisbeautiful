@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Modalità sera: la ricorda per chi torna sul sito.
+    (function () {
+      var sera = {{ site.data.impostazioni.parte_di_sera | default: false | jsonify }};
+      try { var s = localStorage.getItem('tema-colore'); if (s) sera = (s === 'night'); } catch (e) {}
+      document.documentElement.setAttribute('data-theme', sera ? 'night' : 'day');
+    })();
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/css/organic.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/blog.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/img/icona.svg' | relative_url }}" type="image/svg+xml">
+  {% seo %}
+</head>
+<body class="bea">
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <div class="testata-dentro">
+      <a class="logo" href="{{ '/' | relative_url }}">Life is <span class="arancio">Bea</span>utiful</a>
+      <nav class="menu" aria-label="Menu principale">
+        {% for v in site.data.menu.voci %}
+          {% assign attiva = false %}
+          {% if v.url == "/" %}{% if page.url == "/" or page.url == "/index.html" %}{% assign attiva = true %}{% endif %}
+          {% elsif page.url contains v.url %}{% assign attiva = true %}
+          {% elsif v.url == "/lettere/" and page.layout == "lettera" %}{% assign attiva = true %}{% endif %}
+          <a href="{{ v.url | relative_url }}"{% if attiva %} aria-current="page"{% endif %}>{{ v.etichetta }}</a>
+        {% endfor %}
+      </nav>
+      <button type="button" class="btn btn-secondary bottone-sera" data-sera aria-pressed="false">
+        <svg class="icona-luna" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+        <svg class="icona-sole" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+        <span class="etichetta-sera">Sera</span><span class="etichetta-giorno">Giorno</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    {{ content }}
+  </main>
+
+  {% if page.mostra_te %}{% include te.html %}{% endif %}
+
+  {% capture modulo %}{% include modulo-attivo.html %}{% endcapture %}
+  <footer class="contenitore piede">
+    <div class="piede-box">
+      <div class="cerchio" aria-hidden="true" style="width:160px;height:160px;background:var(--color-accent-200);left:-50px;top:-70px"></div>
+      <div class="sopra">
+        <h2>Una lettera nella tua casella</h2>
+        <p class="soft">Ogni tanto, quando ho qualcosa da dirti. Mai spam, solo parole scritte con calma.</p>
+      </div>
+      <form class="sopra iscrizione" data-modulo action="{{ modulo }}" method="POST"
+            data-ok="Che bello averti qui. A presto, nella tua casella.">
+        <input type="hidden" name="tipo" value="Iscrizione alla newsletter">
+        <input type="hidden" name="_subject" value="Nuova iscrizione alla newsletter">
+        <div class="riga-iscrizione">
+          <label class="nascosto" for="email-newsletter">La tua email</label>
+          <input class="input" id="email-newsletter" type="email" name="email" required placeholder="la-tua@email.it">
+          <button class="btn btn-primary" type="submit">Iscriviti</button>
+        </div>
+        <p class="piccolo-soft">Iscrivendoti accetti la <a href="{{ '/privacy/' | relative_url }}">privacy policy</a>. Puoi cancellarti quando vuoi.</p>
+      </form>
+    </div>
+    <div class="piede-fondo">
+      <span>Life is <span class="arancio">Bea</span>utiful · {{ site.data.impostazioni.firma_footer }}</span>
+      <span><a href="{{ '/privacy/' | relative_url }}">Privacy</a> · © {{ site.time | date: "%Y" }} Beatrice</span>
+    </div>
+  </footer>
+
+  <script src="{{ '/assets/js/blog.js' | relative_url }}"></script>
+</body>
+</html>

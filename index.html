@@ -1,0 +1,103 @@
+---
+layout: default
+mostra_te: true
+---
+{%- assign ultima = site.posts | first -%}
+{%- assign t_ultima = site.data.temi.temi | where: "id", ultima.tema | first -%}
+
+{% if site.data.impostazioni.home == "bacheca" %}
+<!-- HOME · BACHECA -->
+<section class="contenitore bacheca-testa">
+  <div class="saluto">
+    <div class="avatar-grande" aria-hidden="true">B</div>
+    <span class="soft">Ciao, sono Bea. Studio a Torino e scrivo per te.</span>
+  </div>
+  <h1 class="titolo-bacheca">Come stai, <span class="arancio">davvero</span>?</h1>
+  <p class="soft sottotitolo">Dimmi come ti senti oggi e ti consiglio da dove cominciare. Nessuno ti guarda, qui.</p>
+  <div class="umori" data-umori>
+    {% for u in site.data.umori.umori %}
+    <button type="button" class="btn btn-secondary umore" aria-pressed="false" aria-controls="umore-{{ u.id }}" data-umore="{{ u.id }}">{{ u.etichetta }}</button>
+    {% endfor %}
+  </div>
+  {% for u in site.data.umori.umori %}
+  <div class="umore-risposta" id="umore-{{ u.id }}" hidden>
+    <p class="umore-nota">{{ u.nota }}</p>
+    <div class="griglia-umore">
+      {% assign mostrate = 0 %}
+      {% for p in site.posts %}
+        {% if u.temi contains p.tema and mostrate < 3 %}
+        {% assign mostrate = mostrate | plus: 1 %}
+        <a class="carta-umore" href="{{ p.url | relative_url }}">
+          <span class="carta-umore-titolo">{{ p.title }}</span>
+          <span class="soft piccolo-14">{{ p.estratto }}</span>
+          <span class="piccolo-soft">{% include minuti.html post=p %} min di lettura</span>
+        </a>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="contenitore blocco">
+  <h2 class="titolo-sezione">La bacheca delle lettere</h2>
+  <div class="griglia-foglietti">
+    {% for p in site.posts %}{% include foglietto.html post=p i=forloop.index0 %}{% endfor %}
+  </div>
+</section>
+
+{% else %}
+<!-- HOME · DIARIO -->
+<section class="contenitore eroe">
+  <div class="eroe-testo">
+    <span class="tag tag-accent-2">Il blog di Beatrice</span>
+    <h1 class="titolo-eroe">Life is <span class="arancio">Bea</span>utiful</h1>
+    <p class="soft eroe-frase">Uno spazio per tutti coloro che dimenticano di star vivendo per la prima volta. Si parla di tutto, senza pregiudizi, preferibilmente davanti a una buona tazza di tè.</p>
+    <div class="bottoni">
+      {% if ultima %}<a class="btn btn-primary grande" href="{{ ultima.url | relative_url }}">Inizia a leggere</a>{% endif %}
+      <a class="btn btn-secondary grande" href="{{ '/chi-sono/' | relative_url }}">Chi sono</a>
+    </div>
+  </div>
+  <div class="eroe-figura">
+    <div class="cerchio" aria-hidden="true" style="inset:4% 8% 18% 6%;background:var(--color-accent-300)"></div>
+    <div class="cerchio" aria-hidden="true" style="width:44%;aspect-ratio:1/1;background:var(--color-accent-2-400);right:0;bottom:8%"></div>
+    <div class="cerchio" aria-hidden="true" style="width:20%;aspect-ratio:1/1;background:var(--color-accent);left:2%;top:2%"></div>
+    <div class="cerchio" aria-hidden="true" style="width:10%;aspect-ratio:1/1;background:var(--color-neutral-400);right:14%;top:10%"></div>
+    {% if ultima %}
+    <a class="nuova-lettera" href="{{ ultima.url | relative_url }}">
+      <span class="occhiello">Nuova lettera</span>
+      <span class="nuova-lettera-titolo">{{ ultima.title }}</span>
+      <span class="piccolo-soft-13">{{ t_ultima.nome }} · {% include minuti.html post=ultima %} min di lettura</span>
+    </a>
+    {% endif %}
+  </div>
+</section>
+
+<section class="contenitore blocco">
+  <h2 class="titolo-sezione">Dal diario</h2>
+  <div class="lista-righe">
+    {% for p in site.posts offset: 1 limit: 5 %}{% include riga-lettera.html post=p %}{% endfor %}
+  </div>
+  <a class="btn btn-ghost tutte" href="{{ '/lettere/' | relative_url }}">Tutte le lettere →</a>
+</section>
+
+<section class="contenitore blocco">
+  <h2 class="titolo-sezione stretto-sotto">Di cosa parliamo</h2>
+  <p class="soft sottotitolo-17">Scegli da dove partire.</p>
+  <div class="griglia-temi-piccola">
+    {% for t in site.data.temi.temi %}{% include carta-tema.html t=t %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<!-- NON SEI SOLO/A -->
+<section class="contenitore banda">
+  <div class="banda-box">
+    <div class="cerchio" aria-hidden="true" style="width:220px;height:220px;background:var(--color-accent-2-300);right:-60px;bottom:-90px"></div>
+    <h2 class="sopra salvia">Non sei solo/a</h2>
+    <div class="sopra bottoni">
+      <a class="btn btn-primary grande" href="{{ '/non-sei-solo/' | relative_url }}">Trova aiuto</a>
+      <a class="btn btn-secondary grande su-sfondo" href="{{ '/scrivimi/' | relative_url }}">Scrivimi in anonimo</a>
+    </div>
+  </div>
+</section>

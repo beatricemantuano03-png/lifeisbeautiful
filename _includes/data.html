@@ -1,0 +1,4 @@
+{%- comment -%}Scrive una data in italiano: {% include data.html d=page.date %}{%- endcomment -%}
+{%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
+{%- assign m = include.d | date: "%-m" | minus: 1 -%}
+{%- if include.mese -%}{{ mesi[m] | capitalize }} {{ include.d | date: "%Y" }}{%- else -%}{{ include.d | date: "%-d" }} {{ mesi[m] }} {{ include.d | date: "%Y" }}{%- endif -%}

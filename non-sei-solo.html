@@ -1,0 +1,37 @@
+---
+layout: default
+title: Non sei solo/a
+permalink: /non-sei-solo/
+---
+{%- assign a = site.data.aiuto -%}
+<section class="contenitore aiuto blocco-pagina">
+  <div class="intro-pagina">
+    <h1 class="titolo-pagina salvia">Non sei solo/a</h1>
+    <p class="sottotitolo-19">{{ a.introduzione }}</p>
+  </div>
+  <div class="emergenza">
+    <a class="emergenza-numero" href="tel:{{ a.emergenza.numero }}">{{ a.emergenza.numero }}</a>
+    <span>{{ a.emergenza.testo }}</span>
+  </div>
+  <div class="griglia-risorse">
+    {% for r in a.risorse %}
+    <div class="risorsa">
+      <span class="risorsa-nome">{{ r.nome }}</span>
+      {% if r.link and r.link != "" %}<a class="risorsa-contatto" href="{{ r.link }}">{{ r.contatto }}</a>{% else %}<span class="risorsa-contatto">{{ r.contatto }}</span>{% endif %}
+      <span class="soft piccolo-14">{{ r.nota }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="passi">
+    <h2>Tre piccole cose da fare adesso</h2>
+    <div class="griglia-passi">
+      {% for s in a.passi %}
+      <div class="passo">
+        <span class="passo-numero" aria-hidden="true">{{ forloop.index }}</span>
+        <span><strong>{{ s.titolo }}</strong><br><span class="soft piccolo-15">{{ s.testo }}</span></span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  <p class="piccolo-soft-13">Numeri e orari possono cambiare: controlla sempre i siti ufficiali dei servizi.</p>
+</section>

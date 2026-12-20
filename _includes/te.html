@@ -1,0 +1,27 @@
+{%- assign imp = site.data.impostazioni -%}
+{%- if imp.paypal_me != "" and imp.paypal_me -%}
+<section class="contenitore te-sezione">
+  <div class="te-box">
+    <div class="te-intro">
+      <div class="te-icona" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"></path><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path><path d="M6 2v2M10 2v2M14 2v2"></path></svg>
+      </div>
+      <div>
+        <h2>Offrimi un tè</h2>
+        <p class="soft">Questo spazio è e resterà gratuito. Se ti è stato utile e vuoi aiutarmi a tenerlo acceso, ogni tazza conta. Grazie davvero.</p>
+      </div>
+    </div>
+    <div class="te-scelta" data-te data-paypal="{{ imp.paypal_me }}">
+      <div class="te-opzioni" role="radiogroup" aria-label="Quanto vuoi offrire">
+        {% for o in imp.te %}
+        <button type="button" class="te-opzione" role="radio" aria-checked="{% if forloop.index == 2 %}true{% else %}false{% endif %}" data-importo="{{ o.importo }}">
+          <span class="te-importo">{{ o.importo }} €</span>
+          <span class="piccolo-soft">{{ o.etichetta }}</span>
+        </button>
+        {% endfor %}
+      </div>
+      <a class="btn btn-primary grande" data-te-link href="https://paypal.me/{{ imp.paypal_me }}" target="_blank" rel="noopener">Offri un tè</a>
+    </div>
+  </div>
+</section>
+{%- endif -%}

@@ -1,0 +1,19 @@
+{%- comment -%}Una lettera "appesa" nella home bacheca.{%- endcomment -%}
+{%- assign t = site.data.temi.temi | where: "id", include.post.tema | first -%}
+{%- assign inclinazioni = "-1.2deg,0.8deg,-0.5deg,1.1deg,-0.9deg,0.6deg" | split: "," -%}
+{%- assign i = include.i | modulo: 6 -%}
+<a class="foglietto" href="{{ include.post.url | relative_url }}" style="--tilt:{{ inclinazioni[i] }}">
+  <span class="foglietto-cover" aria-hidden="true">
+    <span class="cerchio" style="width:170px;height:170px;background:{{ t.c1 }};left:-30px;bottom:-60px"></span>
+    <span class="cerchio" style="width:74px;height:74px;background:{{ t.c2 }};right:32px;top:26px"></span>
+    <span class="puntina"></span>
+  </span>
+  <span class="foglietto-testo">
+    <span class="tra">
+      {% include tag-tema.html tema=include.post.tema %}
+      <span class="piccolo">{% include minuti.html post=include.post %} min</span>
+    </span>
+    <span class="foglietto-titolo">{{ include.post.title }}</span>
+    <span class="foglietto-estratto">{{ include.post.estratto }}</span>
+  </span>
+</a>

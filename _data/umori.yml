@@ -1,0 +1,28 @@
+# I pulsanti "Come stai, davvero?" della home in versione bacheca.
+# temi: le lettere di quali temi consigliare (usa gli id di temi.yml).
+
+umori:
+  - id: solo
+    etichetta: Mi sento solo/a
+    temi: [rapporti, cambiamenti]
+    nota: Ti lascio queste due. Non sei l'unica persona a sentirsi così, te lo prometto.
+
+  - id: cambio
+    etichetta: Ho paura di cambiare
+    temi: [cambiamenti]
+    nota: Per chi sta in bilico. Prenditi il tuo tempo.
+
+  - id: timido
+    etichetta: Mi blocco con gli altri
+    temi: [timidezza]
+    nota: Un passo minuscolo alla volta. Comincia da qui.
+
+  - id: indietro
+    etichetta: Mi sento indietro
+    temi: [crescita]
+    nota: Non sei in ritardo. Leggi questa, poi respira.
+
+  - id: rapporti
+    etichetta: Un rapporto mi pesa
+    temi: [rapporti]
+    nota: Le relazioni sono complicate e meravigliose. Ecco da dove partire.

@@ -1,0 +1,2 @@
+{%- assign t = site.data.temi.temi | where: "id", include.tema | first -%}
+<span class="tag tag-{{ t.colore | default: 'neutral' }}">{{ t.nome | default: include.tema }}</span>

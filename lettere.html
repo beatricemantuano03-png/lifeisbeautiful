@@ -1,0 +1,46 @@
+---
+layout: default
+title: Tutte le lettere
+permalink: /lettere/
+---
+<section class="contenitore medio-largo archivio" data-archivio>
+  <div class="archivio-testa">
+    <h1 class="titolo-pagina">Tutte le lettere</h1>
+    <p class="soft sottotitolo-18" data-conta>{% if site.posts.size == 1 %}1 lettera, scritta con cura.{% else %}{{ site.posts.size }} lettere, scritte con cura.{% endif %}</p>
+  </div>
+  <label class="nascosto" for="cerca">Cerca tra le lettere</label>
+  <input class="input cerca" id="cerca" type="search" data-cerca placeholder="Cerca una parola, un'emozione…">
+  <div class="filtri" role="group" aria-label="Filtra per tema">
+    <button type="button" class="btn btn-primary filtro" data-filtro="tutti" aria-pressed="true">Tutti</button>
+    {% for t in site.data.temi.temi %}
+    <button type="button" class="btn btn-secondary filtro" data-filtro="{{ t.id }}" aria-pressed="false">{{ t.nome }}</button>
+    {% endfor %}
+  </div>
+  <div class="nessun-risultato" data-vuoto hidden>Non ho ancora scritto di questo. <a href="{{ '/scrivimi/' | relative_url }}">Vuoi suggerirmelo?</a></div>
+
+  {% assign perMese = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m'" %}
+  {% for g in perMese %}
+  {% assign primo = g.items | first %}
+  <div class="mese" data-mese>
+    <h2 class="mese-titolo">{% include data.html d=primo.date mese=true %}</h2>
+    {% for p in g.items %}
+    {% assign t = site.data.temi.temi | where: "id", p.tema | first %}
+    <a class="voce-archivio" href="{{ p.url | relative_url }}" data-tema="{{ p.tema }}"
+       data-testo="{{ p.title | append: ' ' | append: p.estratto | append: ' ' | append: p.content | strip_html | strip_newlines | downcase | escape }}">
+      <span class="pallino" aria-hidden="true">
+        <span class="cerchio" style="width:56px;height:56px;background:{{ t.c1 }};left:-8px;bottom:-14px"></span>
+        <span class="cerchio" style="width:22px;height:22px;background:{{ t.c2 }};right:12px;top:12px"></span>
+      </span>
+      <span class="voce-testo">
+        <span class="voce-titolo">{{ p.title }}</span>
+        <span class="soft piccolo-14">{{ p.estratto }}</span>
+      </span>
+      <span class="riga-meta">
+        {% include tag-tema.html tema=p.tema %}
+        <span class="piccolo">{% include minuti.html post=p %} min</span>
+      </span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>

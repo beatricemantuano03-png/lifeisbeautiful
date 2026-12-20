@@ -1,0 +1,12 @@
+{%- comment -%}Una lettera nella lista "Dal diario" della home.{%- endcomment -%}
+<a class="riga-lettera" href="{{ include.post.url | relative_url }}">
+  <span class="riga-data">{% include data.html d=include.post.date %}</span>
+  <span class="riga-testo">
+    <span class="riga-titolo">{{ include.post.title }}</span>
+    <span class="riga-estratto">{{ include.post.estratto }}</span>
+  </span>
+  <span class="riga-meta">
+    {% include tag-tema.html tema=include.post.tema %}
+    <span class="piccolo">{% include minuti.html post=include.post %} min</span>
+  </span>
+</a>

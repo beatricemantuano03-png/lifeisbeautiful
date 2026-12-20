@@ -1,0 +1,42 @@
+# La pagina "Non sei solo/a". Controlla ogni tanto che numeri e orari
+# siano ancora giusti sui siti ufficiali dei servizi.
+
+introduzione: "Chiedere aiuto non è un fallimento: è uno dei gesti più coraggiosi che esistano. Qui trovi persone preparate ad ascoltarti, gratis."
+
+emergenza:
+  numero: "112"
+  testo: Se tu o qualcuno siete in pericolo adesso, chiama il numero unico di emergenza.
+
+risorse:
+  - nome: Telefono Amico Italia
+    contatto: 02 2327 2327
+    link: tel:+390223272327
+    nota: "Ascolto anonimo per chi si sente solo o in difficoltà. Anche su WhatsApp: 324 011 7252."
+
+  - nome: Samaritans Onlus
+    contatto: 06 77208977
+    link: tel:+390677208977
+    nota: Ascolto per chi attraversa un momento di crisi o pensieri difficili. Ogni giorno, dalle 13 alle 22.
+
+  - nome: Telefono Azzurro
+    contatto: "19696"
+    link: tel:19696
+    nota: Per bambini e ragazzi fino ai 18 anni, anche in chat.
+
+  - nome: Antiviolenza e stalking
+    contatto: "1522"
+    link: tel:1522
+    nota: Gratuito, attivo 24 ore su 24, anche in chat.
+
+  - nome: Università di Torino
+    contatto: Sportello psicologico
+    link: ""
+    nota: Consulenza gratuita per studenti e studentesse UniTo. Trovi come prenotare sul sito dell'ateneo.
+
+passi:
+  - titolo: Respira lentamente
+    testo: Inspira contando fino a quattro, espira fino a sei. Ripeti cinque volte.
+  - titolo: Nomina cinque cose
+    testo: Guardati intorno e di' ad alta voce cinque cose che vedi. Ti riporta qui.
+  - titolo: Scrivi a una persona
+    testo: Anche solo «Ci sei?». Non devi spiegare tutto subito.

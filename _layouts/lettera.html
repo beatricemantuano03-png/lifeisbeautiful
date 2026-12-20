@@ -1,0 +1,86 @@
+---
+layout: default
+---
+{%- assign t = site.data.temi.temi | where: "id", page.tema | first -%}
+{%- capture modulo -%}{% include modulo-attivo.html %}{%- endcapture -%}
+<article class="lettera">
+  <a class="btn btn-ghost indietro" href="{{ '/lettere/' | relative_url }}" data-indietro>← Torna indietro</a>
+
+  <div class="lettera-cover" aria-hidden="true">
+    <div class="cerchio" style="width:260px;height:260px;background:{{ t.c1 }};left:-40px;bottom:-110px"></div>
+    <div class="cerchio" style="width:110px;height:110px;background:{{ t.c2 }};right:60px;top:36px"></div>
+    <div class="cerchio" style="width:26px;height:26px;background:var(--color-accent);right:200px;top:110px"></div>
+  </div>
+
+  <header class="lettera-testa">
+    <div class="riga-tag">
+      {% include tag-tema.html tema=page.tema %}
+      <span class="soft piccolo-14">{% include data.html d=page.date %} · {% include minuti.html post=page %} min di lettura</span>
+    </div>
+    <h1>{{ page.title }}</h1>
+    {% if page.estratto %}<p class="lettera-estratto">{{ page.estratto }}</p>{% endif %}
+  </header>
+
+  {% if site.data.impostazioni.mostra_canzone and page.canzone and page.canzone != "" %}
+  <div class="canzone">
+    <div class="canzone-icona" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+    </div>
+    <div class="canzone-testo">
+      <span class="occhiello">Da ascoltare mentre leggi</span>
+      <span class="canzone-titolo">{{ page.canzone }}</span>
+    </div>
+    {% if page.canzone_link and page.canzone_link != "" %}<a href="{{ page.canzone_link }}" target="_blank" rel="noopener">Ascolta</a>{% endif %}
+  </div>
+  {% endif %}
+
+  <div class="lettera-corpo">
+    {{ content }}
+    <p class="firma">Con affetto, Bea</p>
+  </div>
+
+  {%- assign commenti = page.commenti | default: empty -%}
+  <section class="commenti" aria-labelledby="titolo-commenti">
+    <h3 id="titolo-commenti">Due parole ({{ commenti | size }})</h3>
+    {% for c in commenti %}
+    <div class="commento">
+      <div class="avatar" aria-hidden="true">{{ c.nome | default: "A" | slice: 0 | upcase }}</div>
+      <div class="commento-testo">
+        <div class="commento-testa"><strong>{{ c.nome | default: "Anonimo" }}</strong> <span class="soft piccolo-13">{{ c.quando }}</span></div>
+        <p>{{ c.testo }}</p>
+      </div>
+    </div>
+    {% endfor %}
+    <form class="commento-modulo" data-modulo action="{{ modulo }}" method="POST"
+          data-ok="Grazie! Il tuo commento è arrivato: lo leggo e poi lo pubblico qui.">
+      <input type="hidden" name="tipo" value="Commento">
+      <input type="hidden" name="lettera" value="{{ page.title | escape }}">
+      <input type="hidden" name="_subject" value="Nuovo commento a: {{ page.title | escape }}">
+      <div class="field"><label for="c-nome">Nome (o soprannome, se preferisci)</label><input class="input" id="c-nome" name="nome" placeholder="Anonimo"></div>
+      <div class="field"><label for="c-testo">Il tuo commento</label><textarea class="input" id="c-testo" name="commento" required placeholder="Scrivi con gentilezza, qui siamo al sicuro."></textarea></div>
+      <div class="tra">
+        <span class="soft piccolo-13">I commenti vengono letti da Bea prima di apparire.</span>
+        <button class="btn btn-primary medio" type="submit">Pubblica</button>
+      </div>
+    </form>
+  </section>
+
+  {%- comment -%} Leggi anche: prima le lettere dello stesso tema, poi le altre. {%- endcomment -%}
+  {%- assign stesso = site.posts | where: "tema", page.tema | where_exp: "p", "p.url != page.url" -%}
+  {%- assign altri = site.posts | where_exp: "p", "p.tema != page.tema" -%}
+  {%- assign correlate = stesso | concat: altri -%}
+  {% if correlate.size > 0 %}
+  <section class="leggi-anche">
+    <h3>Leggi anche</h3>
+    <div class="griglia-correlate">
+      {% for p in correlate limit: 2 %}
+      <a class="carta-correlata" href="{{ p.url | relative_url }}">
+        {% include tag-tema.html tema=p.tema %}
+        <span class="carta-correlata-titolo">{{ p.title }}</span>
+        <span class="piccolo-soft">{% include minuti.html post=p %} min</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</article>
