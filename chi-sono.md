@@ -6,7 +6,7 @@ mostra_te: true
 saluto: Ciao! Sono Beatrice,
 # Quando avrai una tua foto o illustrazione, caricala in assets/img
 # e scrivi qui il suo percorso, per esempio /assets/img/bea.jpg
-foto: ""
+foto: "/assets/img/bea.jpg"
 ---
 
 ho 23 anni e sono una studentessa magistrale di Lingue all'Università di Torino. Amo scrivere da quando ero bambina, e a questa passione si è aggiunta, piano piano, la voglia di aiutare chi mi sta intorno.
