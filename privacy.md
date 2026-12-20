@@ -4,48 +4,48 @@ title: Privacy
 permalink: /privacy/
 ---
 
-Questa pagina spiega quali dati raccoglie *Life is Beautiful*, perché e cosa puoi fare per controllarli. Ho cercato di scriverla in modo semplice, come il resto del blog.
+### Chi sono
 
-### Chi gestisce i tuoi dati
+Sono **Beatrice Mantuano** e curo questo blog da sola: sono io la responsabile dei dati che mi lasci qui. Se hai domande o vuoi chiedermi qualcosa sui tuoi dati, scrivimi a **[beasletterbox@gmail.com](mailto:beasletterbox@gmail.com)**.
 
-Il blog è curato da **Beatrice Mantuano**, che è titolare del trattamento dei dati. Per qualsiasi domanda o richiesta sui tuoi dati puoi scrivere a **[beasletterbox@gmail.com](mailto:beasletterbox@gmail.com)**.
+### Cosa mi arriva quando mi scrivi
 
-### Quali dati raccolgo e perché
+**Da "Scrivimi"** mi arriva il tuo messaggio. Se scegli di firmarti, anche il nome e, se lo lasci, la tua email, che uso solo per risponderti. Se scrivi in anonimo, nome ed email non partono proprio.
 
-- **Messaggi da "Scrivimi".** Ricevo il testo che scrivi. Se scegli "Con il mio nome", ricevo anche il nome e, se lo inserisci, l'indirizzo email. Li uso solo per leggerti e, se lo desideri, risponderti. Se scegli "In anonimo", nome ed email non vengono inviati.
-- **Commenti.** Ricevo il nome o soprannome che scegli, il testo del commento e il titolo dell'articolo. Leggo ogni commento prima di decidere se pubblicarlo sotto l'articolo: se lo pubblico, nome e testo diventano visibili a chiunque visiti il sito.
-- **Newsletter.** Ricevo il tuo indirizzo email, che uso solo per mandarti i nuovi articoli.
+**Dai commenti** mi arrivano il nome (o il soprannome) che scegli, quello che hai scritto e l'articolo a cui ti riferisci. Leggo ogni commento prima di pubblicarlo; una volta pubblicato, nome e testo li può leggere chiunque passi di qui.
 
-La base di questi trattamenti è il tuo **consenso**, che dai scegliendo di inviarmi il messaggio, il commento o l'iscrizione, e che puoi ritirare in qualsiasi momento.
+**Dalla newsletter** mi arriva solo il tuo indirizzo email, che uso per mandarti i nuovi articoli e nient'altro.
 
-Nei messaggi a volte si raccontano cose delicate, come il proprio stato di salute o momenti difficili. Le leggo con cura e le uso solo per leggerti e risponderti: non le pubblico e non le condivido con nessuno. Se vuoi restare anonimo/a, ti consiglio di non inserire nel testo dettagli che permettano di riconoscerti.
+In tutti e tre i casi sei tu a decidere di mandarmeli, e puoi cambiare idea quando vuoi.
 
-### Chi altro tratta i dati
+So che a volte si scrivono cose delicate: momenti difficili, problemi di salute, pensieri che non si dicono a nessuno. Le leggo con cura e restano tra me e te: non le pubblico e non le giro a nessuno. Se vuoi restare anonimo/a, evita di inserire dettagli che potrebbero farti riconoscere.
 
-- **Formspree** (Formspree, Inc., Stati Uniti) riceve i moduli del sito e me li inoltra per email. Anche quando scrivi in anonimo, Formspree può registrare dati tecnici come l'indirizzo IP, che io non uso per identificarti. Poiché Formspree ha sede negli Stati Uniti, i dati vengono trasferiti fuori dall'Unione europea, secondo le garanzie descritte nella sua [privacy policy](https://formspree.io/legal/privacy-policy/).
-- **GitHub Pages** (GitHub, Inc., Stati Uniti) ospita il sito. Come ogni servizio di questo tipo, registra dati tecnici delle visite, come l'indirizzo IP, per motivi di sicurezza e funzionamento. Trovi i dettagli nella [privacy policy di GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
-- **Gmail** (Google) è la casella di posta in cui ricevo i messaggi.
+### Chi mi aiuta a far funzionare il blog
 
-Non vendo, non cedo e non uso i tuoi dati per pubblicità.
+Da sola non ce la farei, quindi uso tre servizi esterni, tutti di aziende con sede negli Stati Uniti. Questo vuol dire che i dati passano anche fuori dall'Unione europea, con le garanzie che ciascuna azienda spiega nella sua privacy policy.
 
-### Per quanto tempo li conservo
+- **[Formspree](https://formspree.io/legal/privacy-policy/)** riceve i messaggi, i commenti e le iscrizioni e me li manda per email. Anche quando scrivi in anonimo può registrare dati tecnici come l'indirizzo IP: io non li uso per capire chi sei.
+- **[GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)** ospita il sito e, come succede con qualsiasi sito, registra alcuni dati tecnici delle visite per motivi di sicurezza.
+- **Gmail** è la casella in cui leggo quello che mi scrivi.
 
-- I messaggi e i commenti non pubblicati restano nella mia casella di posta finché servono per risponderti; puoi chiedermi di cancellarli quando vuoi.
-- I commenti pubblicati restano sotto l'articolo finché non mi chiedi di toglierli.
-- L'indirizzo email della newsletter resta finché non ti cancelli.
+I tuoi dati non li vendo, non li cedo e non li uso per nessun tipo di pubblicità.
+
+### Quanto tempo li tengo
+
+Tengo i messaggi finché mi servono per risponderti, e li cancello se me lo chiedi. I commenti pubblicati restano sotto l'articolo finché non mi chiedi di toglierli. La tua email resta nella newsletter finché non decidi di andartene.
 
 ### Cookie
 
-Il sito **non usa cookie** né strumenti di statistica o di profilazione. Il pulsante "Sera/Giorno" ricorda la tua scelta solo dentro il tuo browser, senza mandarla a nessuno.
+Qui non ci sono cookie né statistiche: non so chi visita il blog e va bene così. L'unica cosa che il sito ricorda è se preferisci la modalità sera o giorno, e la ricorda solo il tuo browser.
 
-### I tuoi diritti
+### Cosa puoi chiedermi
 
-Puoi chiedermi in qualsiasi momento di vedere i dati che mi hai lasciato, correggerli, cancellarli, limitarne l'uso, riceverne una copia o opporti al loro trattamento, e puoi ritirare il consenso che hai dato. Per cancellarti dalla newsletter basta rispondere a una qualsiasi email o scrivermi. Per tutte queste richieste scrivi a **[beasletterbox@gmail.com](mailto:beasletterbox@gmail.com)**.
+Puoi chiedermi in qualsiasi momento di vedere i dati che mi hai lasciato, di correggerli, di cancellarli, di non usarli più o di dartene una copia. Per uscire dalla newsletter basta rispondere a una qualsiasi mail. Per tutto il resto scrivimi a **[beasletterbox@gmail.com](mailto:beasletterbox@gmail.com)** e ti rispondo.
 
-Se pensi che i tuoi dati siano trattati in modo scorretto, puoi presentare un reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+Se pensi che io abbia trattato i tuoi dati in modo scorretto, hai anche il diritto di rivolgerti al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
 
 ### Se hai meno di 14 anni
 
-Se hai meno di 14 anni, prima di scrivermi o iscriverti alla newsletter chiedi il permesso a un genitore o a chi si prende cura di te.
+Prima di scrivermi o di iscriverti alla newsletter, chiedi il permesso a un genitore o a chi si prende cura di te.
 
 *Ultimo aggiornamento: 20 dicembre 2026.*
