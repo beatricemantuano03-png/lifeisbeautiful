@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<section class="contenitore chi-sono">
+  <div class="ritratto">
+    <div class="cerchio" aria-hidden="true" style="width:28%;aspect-ratio:1/1;background:var(--color-accent-2-400);right:-2%;top:2%"></div>
+    <div class="ritratto-foto">
+      {% if page.foto and page.foto != "" %}
+        {% if site.baseurl != "" and page.foto contains site.baseurl %}{% assign src = page.foto %}{% else %}{% assign src = page.foto | relative_url %}{% endif %}
+        <img src="{{ src }}" alt="Beatrice">
+      {% else %}
+        <span class="segnaposto">illustrazione o ritratto di Bea</span>
+      {% endif %}
+    </div>
+    <div class="cerchio" aria-hidden="true" style="width:16%;aspect-ratio:1/1;background:var(--color-accent);left:4%;bottom:6%"></div>
+  </div>
+  <div class="chi-sono-testo">
+    <span class="tag tag-accent">Chi sono</span>
+    <h1 class="titolo-chi">{{ page.saluto }}</h1>
+    <div class="chi-sono-corpo">{{ content }}</div>
+    <p class="firma">— Bea</p>
+    <div class="bottoni">
+      <a class="btn btn-primary grande" href="{{ '/scrivimi/' | relative_url }}">Scrivimi</a>
+      <a class="btn btn-secondary grande" href="{{ '/lettere/' | relative_url }}">Leggi le lettere</a>
+    </div>
+  </div>
+</section>

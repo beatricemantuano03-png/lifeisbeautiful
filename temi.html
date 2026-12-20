@@ -1,0 +1,14 @@
+---
+layout: default
+title: I temi
+permalink: /temi/
+---
+<section class="contenitore blocco-pagina">
+  <div class="intro-pagina">
+    <h1 class="titolo-pagina">I temi</h1>
+    <p class="soft sottotitolo-18">Quattro stanze di una stessa casa. Entra in quella che ti somiglia di più oggi.</p>
+  </div>
+  <div class="griglia-temi-grande">
+    {% for t in site.data.temi.temi %}{% include carta-tema.html t=t grande=true %}{% endfor %}
+  </div>
+</section>

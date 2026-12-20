@@ -1,0 +1,36 @@
+---
+layout: default
+title: Scrivimi
+permalink: /scrivimi/
+---
+{%- capture modulo -%}{% include modulo-attivo.html %}{%- endcapture -%}
+<section class="contenitore stretto blocco-pagina">
+  <div class="intro-pagina">
+    <h1 class="titolo-pagina">Scrivimi, anche in anonimo.</h1>
+    <p class="soft sottotitolo-18">Una cosa che ti pesa, un tema di cui vorresti leggere, o anche solo un saluto. Leggo tutto, con cura. A volte rispondo in una lettera sul blog, senza mai rivelare chi sei.</p>
+  </div>
+
+  <form class="scrivimi-box" data-modulo data-scrivimi action="{{ modulo }}" method="POST" data-ok-box="#scrivimi-ok">
+    <input type="hidden" name="tipo" value="Messaggio da Scrivimi">
+    <input type="hidden" name="_subject" value="Nuovo messaggio dal blog">
+    <div class="filtri" role="group" aria-label="Come vuoi scrivere">
+      <button type="button" class="btn btn-primary medio" data-modo="anonimo" aria-pressed="true">In anonimo</button>
+      <button type="button" class="btn btn-secondary medio" data-modo="nome" aria-pressed="false">Con il mio nome</button>
+    </div>
+    <div class="campi-nome" data-campi-nome hidden>
+      <div class="field"><label for="m-nome">Nome</label><input class="input" id="m-nome" name="nome" disabled></div>
+      <div class="field"><label for="m-email">Email, se vuoi una risposta</label><input class="input" id="m-email" type="email" name="email" placeholder="facoltativa" disabled></div>
+    </div>
+    <div class="field"><label for="m-testo">Il tuo messaggio</label><textarea class="input messaggio" id="m-testo" name="messaggio" required placeholder="Scrivi quello che senti, come viene."></textarea></div>
+    <div class="tra">
+      <span class="soft piccolo-13 avviso">Questo non è un servizio di emergenza. Se stai male adesso, <a href="{{ '/non-sei-solo/' | relative_url }}">qui trovi chi può aiutarti subito</a>.</span>
+      <button class="btn btn-primary grande" type="submit">Invia</button>
+    </div>
+  </form>
+
+  <div class="ricevuto" id="scrivimi-ok" hidden tabindex="-1">
+    <h2 class="salvia">Ricevuto. Grazie di cuore.</h2>
+    <p>Hai fatto una cosa coraggiosa. Leggerò il tuo messaggio con tutta l'attenzione che merita.</p>
+    <button type="button" class="btn btn-secondary su-sfondo" data-scrivi-ancora>Scrivi ancora</button>
+  </div>
+</section>

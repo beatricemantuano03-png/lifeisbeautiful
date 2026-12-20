@@ -1,0 +1,42 @@
+# Impostazioni tecniche del sito.
+# Le cose che cambierai più spesso (testi, link, numeri) NON sono qui:
+# le trovi nella cartella _data. Questo file si tocca di rado.
+
+title: Life is Beautiful
+description: Uno spazio per tutti coloro che dimenticano di star vivendo per la prima volta.
+lang: it
+author: Beatrice
+
+# Indirizzo del sito. Quando colleghi il tuo dominio, scrivilo in "url"
+# (per esempio https://www.lifeisbeautiful.it) e svuota "baseurl" (baseurl: "").
+url: ""
+# Il nome del repository su GitHub, preceduto da una barra.
+baseurl: "/lifeisbeautiful"
+
+timezone: Europe/Rome
+
+# Ogni lettera avrà un indirizzo del tipo /lettere/titolo-della-lettera/
+permalink: /lettere/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+
+# Ogni lettera usa da sola il modello "lettera"
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: lettera
+      mostra_te: true
+
+# File che servono a te ma non devono finire online
+exclude:
+  - COME-MODIFICARE.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

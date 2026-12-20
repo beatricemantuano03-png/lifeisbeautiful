@@ -1,0 +1,15 @@
+# Le voci del menu in alto, nell'ordine in cui compaiono.
+
+voci:
+  - etichetta: Home
+    url: /
+  - etichetta: Lettere
+    url: /lettere/
+  - etichetta: Temi
+    url: /temi/
+  - etichetta: Chi sono
+    url: /chi-sono/
+  - etichetta: Non sei solo
+    url: /non-sei-solo/
+  - etichetta: Scrivimi
+    url: /scrivimi/

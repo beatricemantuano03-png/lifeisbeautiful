@@ -1,0 +1,2 @@
+{%- comment -%}Minuti di lettura: calcolati da soli, oppure scritti nel campo "minuti" della lettera.{%- endcomment -%}
+{%- if include.post.minuti -%}{{ include.post.minuti }}{%- else -%}{%- assign parole = include.post.content | strip_html | number_of_words -%}{%- assign min = parole | divided_by: 200 | at_least: 1 -%}{{ min }}{%- endif -%}

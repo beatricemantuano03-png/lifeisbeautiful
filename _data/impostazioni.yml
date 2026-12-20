@@ -1,0 +1,33 @@
+# Impostazioni del blog che puoi cambiare quando vuoi.
+
+# Versione della home: "diario" (lista di lettere) oppure "bacheca"
+# (domanda "Come stai, davvero?" + lettere appese come foglietti).
+home: diario
+
+# Il sito parte in modalità sera? (true = sì, false = no)
+# Chi visita può comunque cambiarla col pulsante in alto.
+parte_di_sera: false
+
+# Mostrare il riquadro "Da ascoltare mentre leggi" negli articoli?
+mostra_canzone: true
+
+# Codice del modulo Formspree (le lettere dopo /f/ nell'indirizzo che
+# ti dà Formspree, per esempio "xyzabcde"). Serve per ricevere per email
+# i messaggi di "Scrivimi", i commenti e le iscrizioni alla newsletter.
+formspree: ""
+
+# Il tuo nome utente PayPal.me (solo il nome, senza link).
+# Finché è vuoto, il riquadro "Offrimi un tè" non compare.
+paypal_me: ""
+
+# Le tre tazze di "Offrimi un tè"
+te:
+  - importo: 1
+    etichetta: Una tazza
+  - importo: 3
+    etichetta: Tè e biscotti
+  - importo: 5
+    etichetta: Una teiera intera
+
+# Testo in fondo a ogni pagina
+firma_footer: scritto con cura a Torino
