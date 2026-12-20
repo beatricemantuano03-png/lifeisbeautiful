@@ -4,48 +4,50 @@ title: Privacy
 permalink: /privacy/
 ---
 
-### Chi sono
+### Chi gestisce i dati
 
-Sono **Beatrice Mantuano** e curo questo blog da sola: sono io la responsabile dei dati che mi lasci qui. Se hai domande o vuoi chiedermi qualcosa sui tuoi dati, scrivimi a **[beasletterbox@gmail.com](mailto:beasletterbox@gmail.com)**.
+Il blog lo curo io, Beatrice Mantuano, e sono quindi la titolare del trattamento dei dati che lasci qui. Per qualsiasi domanda puoi scrivermi a [beasletterbox@gmail.com](mailto:beasletterbox@gmail.com).
 
-### Cosa mi arriva quando mi scrivi
+### Cosa ricevo
 
-**Da "Scrivimi"** mi arriva il tuo messaggio. Se scegli di firmarti, anche il nome e, se lo lasci, la tua email, che uso solo per risponderti. Se scrivi in anonimo, nome ed email non partono proprio.
+Se mi scrivi da "Scrivimi" ricevo il tuo messaggio e, solo se decidi di firmarti, anche il tuo nome e la tua email, che mi servono per risponderti. Se invece scegli di scrivere in anonimo, nome ed email non vengono inviati.
 
-**Dai commenti** mi arrivano il nome (o il soprannome) che scegli, quello che hai scritto e l'articolo a cui ti riferisci. Leggo ogni commento prima di pubblicarlo; una volta pubblicato, nome e testo li può leggere chiunque passi di qui.
+Se lasci un commento ricevo il nome o il soprannome che hai scelto, il testo e l'articolo sotto cui l'hai scritto. Prima di pubblicare un commento lo leggo, e una volta online nome e testo sono visibili a chiunque visiti il blog.
 
-**Dalla newsletter** mi arriva solo il tuo indirizzo email, che uso per mandarti i nuovi articoli e nient'altro.
+Se ti iscrivi alla newsletter ricevo soltanto il tuo indirizzo email, che uso per mandarti i nuovi articoli.
 
-In tutti e tre i casi sei tu a decidere di mandarmeli, e puoi cambiare idea quando vuoi.
+In tutti questi casi la base giuridica del trattamento è il tuo consenso, che dai nel momento in cui mi scrivi o ti iscrivi e che puoi revocare quando vuoi.
 
-So che a volte si scrivono cose delicate: momenti difficili, problemi di salute, pensieri che non si dicono a nessuno. Le leggo con cura e restano tra me e te: non le pubblico e non le giro a nessuno. Se vuoi restare anonimo/a, evita di inserire dettagli che potrebbero farti riconoscere.
+Capita che nei messaggi si raccontino cose molto personali, anche legate alla salute o a periodi complicati. Le uso soltanto per leggerti e risponderti, non le pubblico e non le condivido con nessuno. Se preferisci restare anonimo/a, ti consiglio di non scrivere dettagli che potrebbero renderti riconoscibile.
 
-### Chi mi aiuta a far funzionare il blog
+### Servizi esterni e trasferimento dei dati
 
-Da sola non ce la farei, quindi uso tre servizi esterni, tutti di aziende con sede negli Stati Uniti. Questo vuol dire che i dati passano anche fuori dall'Unione europea, con le garanzie che ciascuna azienda spiega nella sua privacy policy.
+Per far funzionare il blog mi appoggio a servizi di aziende con sede negli Stati Uniti, per cui i dati vengono trasferiti anche al di fuori dell'Unione europea, con le garanzie che ognuna descrive nella propria privacy policy.
 
-- **[Formspree](https://formspree.io/legal/privacy-policy/)** riceve i messaggi, i commenti e le iscrizioni e me li manda per email. Anche quando scrivi in anonimo può registrare dati tecnici come l'indirizzo IP: io non li uso per capire chi sei.
-- **[GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)** ospita il sito e, come succede con qualsiasi sito, registra alcuni dati tecnici delle visite per motivi di sicurezza.
-- **Gmail** è la casella in cui leggo quello che mi scrivi.
+[Formspree](https://formspree.io/legal/privacy-policy/) riceve i messaggi, i commenti e le iscrizioni e me li inoltra via email. Anche quando scrivi in anonimo può registrare alcuni dati tecnici, come l'indirizzo IP, che io però non uso per risalire a chi sei.
 
-I tuoi dati non li vendo, non li cedo e non li uso per nessun tipo di pubblicità.
+[GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) ospita il sito e, come qualsiasi servizio di questo tipo, registra dati tecnici delle visite per ragioni di sicurezza.
 
-### Quanto tempo li tengo
+I messaggi poi li leggo su Gmail, il servizio di posta di Google.
 
-Tengo i messaggi finché mi servono per risponderti, e li cancello se me lo chiedi. I commenti pubblicati restano sotto l'articolo finché non mi chiedi di toglierli. La tua email resta nella newsletter finché non decidi di andartene.
+I tuoi dati non li vendo, non li cedo a nessuno e non li uso a fini pubblicitari.
+
+### Per quanto tempo li conservo
+
+Tengo i messaggi per il tempo che mi serve per risponderti, e li cancello prima se me lo chiedi. I commenti pubblicati restano online finché non mi chiedi di toglierli, e la tua email resta nella newsletter finché non decidi di cancellarti.
 
 ### Cookie
 
-Qui non ci sono cookie né statistiche: non so chi visita il blog e va bene così. L'unica cosa che il sito ricorda è se preferisci la modalità sera o giorno, e la ricorda solo il tuo browser.
+Il blog non usa cookie né strumenti di statistica o profilazione. L'unica cosa che ricorda è se hai scelto la modalità giorno o sera, e la salva solo nel tuo browser.
 
-### Cosa puoi chiedermi
+### I tuoi diritti
 
-Puoi chiedermi in qualsiasi momento di vedere i dati che mi hai lasciato, di correggerli, di cancellarli, di non usarli più o di dartene una copia. Per uscire dalla newsletter basta rispondere a una qualsiasi mail. Per tutto il resto scrivimi a **[beasletterbox@gmail.com](mailto:beasletterbox@gmail.com)** e ti rispondo.
+Puoi chiedermi in qualsiasi momento di accedere ai tuoi dati, di rettificarli o cancellarli, di limitarne il trattamento o di opporti, e di riceverne una copia (portabilità). Puoi anche revocare il consenso che mi hai dato. Per uscire dalla newsletter basta rispondere a una delle mail, per tutto il resto puoi scrivermi a [beasletterbox@gmail.com](mailto:beasletterbox@gmail.com).
 
-Se pensi che io abbia trattato i tuoi dati in modo scorretto, hai anche il diritto di rivolgerti al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+Se ritieni che i tuoi dati siano stati trattati in modo non corretto, puoi presentare un reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
 
-### Se hai meno di 14 anni
+### Minori di 14 anni
 
-Prima di scrivermi o di iscriverti alla newsletter, chiedi il permesso a un genitore o a chi si prende cura di te.
+Se hai meno di 14 anni, prima di scrivermi o di iscriverti alla newsletter chiedi il permesso a un genitore o a chi si prende cura di te.
 
 *Ultimo aggiornamento: 20 dicembre 2026.*
