@@ -15,8 +15,8 @@ baseurl: "/lifeisbeautiful"
 
 timezone: Europe/Rome
 
-# Ogni lettera avrà un indirizzo del tipo /lettere/titolo-della-lettera/
-permalink: /lettere/:title/
+# Ogni articolo avrà un indirizzo del tipo /articoli/titolo-dell-articolo/
+permalink: /articoli/:title/
 
 plugins:
   - jekyll-seo-tag
@@ -24,7 +24,7 @@ plugins:
 
 markdown: kramdown
 
-# Ogni lettera usa da sola il modello "lettera"
+# Ogni articolo usa da solo il modello "lettera"
 defaults:
   - scope:
       path: ""

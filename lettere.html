@@ -1,14 +1,14 @@
 ---
 layout: default
-title: Tutte le lettere
-permalink: /lettere/
+title: Tutti gli articoli
+permalink: /articoli/
 ---
 <section class="contenitore medio-largo archivio" data-archivio>
   <div class="archivio-testa">
-    <h1 class="titolo-pagina">Tutte le lettere</h1>
-    <p class="soft sottotitolo-18" data-conta>{% if site.posts.size == 1 %}1 lettera, scritta con cura.{% else %}{{ site.posts.size }} lettere, scritte con cura.{% endif %}</p>
+    <h1 class="titolo-pagina">Tutti gli articoli</h1>
+    <p class="soft sottotitolo-18" data-conta>{% if site.posts.size == 1 %}1 articolo, scritto con cura.{% else %}{{ site.posts.size }} articoli, scritti con cura.{% endif %}</p>
   </div>
-  <label class="nascosto" for="cerca">Cerca tra le lettere</label>
+  <label class="nascosto" for="cerca">Cerca tra gli articoli</label>
   <input class="input cerca" id="cerca" type="search" data-cerca placeholder="Cerca una parola, un'emozione…">
   <div class="filtri" role="group" aria-label="Filtra per tema">
     <button type="button" class="btn btn-primary filtro" data-filtro="tutti" aria-pressed="true">Tutti</button>

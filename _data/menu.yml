@@ -3,8 +3,8 @@
 voci:
   - etichetta: Home
     url: /
-  - etichetta: Lettere
-    url: /lettere/
+  - etichetta: Articoli
+    url: /articoli/
   - etichetta: Temi
     url: /temi/
   - etichetta: Chi sono

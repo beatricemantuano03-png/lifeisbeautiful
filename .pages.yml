@@ -1,0 +1,158 @@
+# Configurazione di Pages CMS (pagescms.org): il pannello per scrivere
+# gli articoli e cambiare i testi del sito senza toccare il codice.
+
+# Se cambi il nome del repository o colleghi un dominio, aggiorna "output"
+# (col dominio diventa semplicemente /assets/img).
+media:
+  input: assets/img
+  output: /lifeisbeautiful/assets/img
+
+content:
+  - name: articoli
+    label: Articoli
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, tema]
+    fields:
+      - name: title
+        label: Titolo
+        type: string
+        required: true
+      - name: date
+        label: Data di pubblicazione
+        type: date
+        required: true
+      - name: tema
+        label: Tema
+        type: select
+        required: true
+        options:
+          values:
+            - { value: rapporti, label: Rapporti }
+            - { value: crescita, label: Crescita }
+            - { value: timidezza, label: Timidezza }
+            - { value: cambiamenti, label: Cambiamenti }
+      - name: estratto
+        label: Frase di anteprima
+        type: text
+      - name: canzone
+        label: Canzone da ascoltare (Artista — Titolo)
+        type: string
+      - name: canzone_link
+        label: Link alla canzone (Spotify, YouTube…)
+        type: string
+      - name: minuti
+        label: Minuti di lettura (lascia vuoto per calcolarli da soli)
+        type: number
+      - name: commenti
+        label: Commenti approvati
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome, type: string }
+          - { name: quando, label: Quando (es. "2 giorni fa"), type: string }
+          - { name: testo, label: Commento, type: text }
+      - name: body
+        label: Testo dell'articolo
+        type: rich-text
+
+  - name: chi-sono
+    label: Pagina "Chi sono"
+    type: file
+    path: chi-sono.md
+    fields:
+      - { name: saluto, label: Saluto in grande, type: string }
+      - { name: foto, label: Foto o illustrazione, type: image }
+      - { name: body, label: Testo, type: rich-text }
+
+  - name: impostazioni
+    label: Impostazioni del blog
+    type: file
+    path: _data/impostazioni.yml
+    fields:
+      - name: home
+        label: Versione della home
+        type: select
+        options:
+          values:
+            - { value: diario, label: Diario }
+            - { value: bacheca, label: Bacheca }
+      - { name: parte_di_sera, label: Il sito parte in modalità sera, type: boolean }
+      - { name: mostra_canzone, label: Mostra la canzone negli articoli, type: boolean }
+      - { name: formspree, label: Codice Formspree, type: string }
+      - { name: paypal_me, label: Nome utente PayPal.me, type: string }
+      - name: te
+        label: Tazze di "Offrimi un tè"
+        type: object
+        list: true
+        fields:
+          - { name: importo, label: Euro, type: number }
+          - { name: etichetta, label: Etichetta, type: string }
+      - { name: firma_footer, label: Frase in fondo alla pagina, type: string }
+
+  - name: aiuto
+    label: Pagina "Non sei solo/a"
+    type: file
+    path: _data/aiuto.yml
+    fields:
+      - { name: introduzione, label: Introduzione, type: text }
+      - name: emergenza
+        label: Riquadro emergenza
+        type: object
+        fields:
+          - { name: numero, label: Numero, type: string }
+          - { name: testo, label: Testo, type: text }
+      - name: risorse
+        label: Servizi di ascolto
+        type: object
+        list: true
+        fields:
+          - { name: nome, label: Nome, type: string }
+          - { name: contatto, label: Numero o contatto, type: string }
+          - { name: link, label: Link (es. tel:+390223272327), type: string }
+          - { name: nota, label: Descrizione, type: text }
+      - name: passi
+        label: Tre piccole cose da fare adesso
+        type: object
+        list: true
+        fields:
+          - { name: titolo, label: Titolo, type: string }
+          - { name: testo, label: Testo, type: text }
+
+  - name: temi
+    label: Temi
+    type: file
+    path: _data/temi.yml
+    fields:
+      - name: temi
+        label: Temi
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "Codice (minuscolo, senza spazi)", type: string }
+          - { name: nome, label: Nome, type: string }
+          - { name: frase, label: Frase, type: text }
+          - name: colore
+            label: Colore dell'etichetta
+            type: select
+            options:
+              values: [accent, accent-2, neutral]
+          - { name: c1, label: Colore cerchio grande, type: string }
+          - { name: c2, label: Colore cerchio piccolo, type: string }
+
+  - name: umori
+    label: '"Come stai, davvero?" (home bacheca)'
+    type: file
+    path: _data/umori.yml
+    fields:
+      - name: umori
+        label: Pulsanti
+        type: object
+        list: true
+        fields:
+          - { name: id, label: "Codice (minuscolo, senza spazi)", type: string }
+          - { name: etichetta, label: Testo del pulsante, type: string }
+          - { name: temi, label: Temi da consigliare, type: string, list: true }
+          - { name: nota, label: Frase di risposta, type: text }

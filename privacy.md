@@ -11,8 +11,8 @@ permalink: /privacy/
 **Cosa raccolgo e perché.**
 
 - *Messaggi da "Scrivimi"*: il testo che scrivi e, solo se scegli di firmarti, nome ed email. Li uso per leggerti e, se lo chiedi, risponderti.
-- *Commenti*: nome o soprannome e testo. Li leggo prima di decidere se pubblicarli sotto la lettera.
-- *Newsletter*: il tuo indirizzo email, per mandarti le nuove lettere. Puoi chiedere di essere cancellato/a in qualsiasi momento rispondendo a una mail o scrivendomi.
+- *Commenti*: nome o soprannome e testo. Li leggo prima di decidere se pubblicarli sotto l'articolo.
+- *Newsletter*: il tuo indirizzo email, per mandarti i nuovi articoli. Puoi chiedere di essere cancellato/a in qualsiasi momento rispondendo a una mail o scrivendomi.
 
 **Servizi esterni.** I moduli passano da Formspree (formspree.io), che mi inoltra i messaggi per email. Il sito è ospitato da GitHub Pages, che come ogni server registra dati tecnici come l'indirizzo IP. [Se aggiungi altri servizi, come PayPal per "Offrimi un tè", elencali qui.]
 

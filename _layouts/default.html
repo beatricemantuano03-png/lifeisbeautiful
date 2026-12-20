@@ -27,7 +27,7 @@
           {% assign attiva = false %}
           {% if v.url == "/" %}{% if page.url == "/" or page.url == "/index.html" %}{% assign attiva = true %}{% endif %}
           {% elsif page.url contains v.url %}{% assign attiva = true %}
-          {% elsif v.url == "/lettere/" and page.layout == "lettera" %}{% assign attiva = true %}{% endif %}
+          {% elsif v.url == "/articoli/" and page.layout == "lettera" %}{% assign attiva = true %}{% endif %}
           <a href="{{ v.url | relative_url }}"{% if attiva %} aria-current="page"{% endif %}>{{ v.etichetta }}</a>
         {% endfor %}
       </nav>
@@ -65,7 +65,7 @@
       </form>
     </div>
     <div class="piede-fondo">
-      <span>Life is <span class="arancio">Bea</span>utiful </span>
+      <span>Life is <span class="arancio">Bea</span>utiful</span>
       <span><a href="{{ '/privacy/' | relative_url }}">Privacy</a> · © {{ site.time | date: "%Y" }} Beatrice</span>
     </div>
   </footer>
