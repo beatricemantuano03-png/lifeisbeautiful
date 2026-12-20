@@ -46,7 +46,7 @@ Tutti i file si possono modificare direttamente su GitHub: apri il file e clicca
 | Le voci del menu | `_data/menu.yml` |
 | I colori di tutto il sito | `assets/css/organic.css`, in alto (le righe `--color-...`) |
 | Testi fissi della home | `index.html` |
-| Privacy policy | `privacy.md` (**da completare prima di pubblicare**) |
+| Privacy policy | `privacy.md` |
 
 ## 5. Scrivere un articolo a mano
 
