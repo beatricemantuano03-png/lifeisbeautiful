@@ -56,7 +56,7 @@ Crea un file in `_posts` con il nome `ANNO-MESE-GIORNO-titolo-senza-spazi.md`, p
 ---
 title: "Un nuovo anno"
 date: 2027-01-10
-tema: crescita
+tema: crescere
 estratto: "La frase che compare nelle anteprime."
 canzone: "Artista — Titolo"
 canzone_link: ""
@@ -71,7 +71,7 @@ Il secondo paragrafo.
 Altri paragrafi...
 ```
 
-- **tema** deve essere uno tra `rapporti`, `crescita`, `timidezza`, `cambiamenti` (o un tema che aggiungi in `_data/temi.yml`).
+- **tema** deve essere uno tra `crescere`, `legami`, `altrove`, `cose-belle` (o un tema che aggiungi in `_data/temi.yml`).
 - I **minuti di lettura** si calcolano da soli.
 - La firma "Con affetto, Bea" la aggiunge il sito.
 - Una riga vuota separa i paragrafi. `**parola**` diventa grassetto, `*parola*` corsivo.

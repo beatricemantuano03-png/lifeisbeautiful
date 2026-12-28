@@ -4,25 +4,25 @@
 umori:
   - id: solo
     etichetta: Mi sento solo/a
-    temi: [rapporti, cambiamenti]
+    temi: [legami, altrove]
     nota: Ti lascio queste due. Non sei l'unica persona a sentirsi così, te lo prometto.
 
   - id: cambio
     etichetta: Ho paura di cambiare
-    temi: [cambiamenti]
+    temi: [altrove, crescere]
     nota: Per chi sta in bilico. Prenditi il tuo tempo.
 
   - id: timido
     etichetta: Mi blocco con gli altri
-    temi: [timidezza]
+    temi: [legami]
     nota: Un passo minuscolo alla volta. Comincia da qui.
 
   - id: indietro
     etichetta: Mi sento indietro
-    temi: [crescita]
+    temi: [crescere]
     nota: Non sei in ritardo. Leggi questa, poi respira.
 
   - id: rapporti
     etichetta: Un rapporto mi pesa
-    temi: [rapporti]
+    temi: [legami]
     nota: Le relazioni sono complicate e meravigliose. Ecco da dove partire.

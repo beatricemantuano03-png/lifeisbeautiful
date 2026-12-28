@@ -3,30 +3,30 @@
 # colore: accent (arancio), accent-2 (salvia) oppure neutral (sabbia)
 
 temi:
-  - id: rapporti
-    nome: Rapporti
-    frase: "Amicizie, amori, famiglia: le (meravigliose) difficoltà di stare insieme."
-    colore: accent
-    c1: var(--color-accent-300)
-    c2: var(--color-accent-500)
-
-  - id: crescita
-    nome: Crescita
-    frase: Gli ostacoli del diventare grandi, affrontati uno alla volta.
+  - id: crescere
+    nome: Crescere
+    frase: "Tu con te stessa: il tempo, il confronto, le scelte, la felicità."
     colore: accent-2
     c1: var(--color-accent-2-300)
     c2: var(--color-accent-2-500)
 
-  - id: timidezza
-    nome: Timidezza
-    frase: Piccoli gesti per farsi spazio nel mondo, senza forzarsi.
+  - id: legami
+    nome: Legami
+    frase: "Tu con gli altri: amicizie, amori, famiglia, coinquiline, solitudine."
+    colore: accent
+    c1: var(--color-accent-300)
+    c2: var(--color-accent-500)
+
+  - id: altrove
+    nome: Altrove
+    frase: "Tu e i luoghi: partire, restare, tornare, le lingue che parliamo."
     colore: neutral
     c1: var(--color-neutral-300)
     c2: var(--color-accent-400)
 
-  - id: cambiamenti
-    nome: Cambiamenti
-    frase: La paura di ciò che finisce e la curiosità di ciò che inizia.
+  - id: cose-belle
+    nome: Cose belle
+    frase: "Film, canzoni, libri e piccoli riti che ci tengono in piedi."
     colore: accent
     c1: var(--color-accent-200)
     c2: var(--color-accent-2-400)

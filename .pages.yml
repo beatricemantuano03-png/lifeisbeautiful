@@ -30,10 +30,10 @@ content:
         required: true
         options:
           values:
-            - { value: rapporti, label: Rapporti }
-            - { value: crescita, label: Crescita }
-            - { value: timidezza, label: Timidezza }
-            - { value: cambiamenti, label: Cambiamenti }
+            - { value: crescere, label: Crescere }
+            - { value: legami, label: Legami }
+            - { value: altrove, label: Altrove }
+            - { value: cose-belle, label: Cose belle }
       - name: estratto
         label: Frase di anteprima
         type: text
