@@ -2,14 +2,19 @@
 title: "Non ho mai imparato a stare al mio passo"
 date: 2026-12-29
 tema: crescere
-estratto: "Perché ci sentiamo in ritardo già a vent’anni, quando la vita è appena cominciata?"
+estratto: "Le lauree degli altri, Instagram e una piccola teoria per smettere di sentirsi indietro."
 canzone: "Bonnie Tyler — Total Eclipse of the Heart"
 canzone_link: ""
 ---
 
-Perché ci sentiamo in ritardo già a vent’anni, quando la vita è appena cominciata? Mio cugino Stefano mi guarda, cerca di mettere insieme una risposta adatta a questa domanda, proprio lui che è sempre stato bravissimo con le parole. “Non lo so, Beatrì” dice alla fine, un po’ perplesso, “però mi ricordo, mi ricordo che a vent’anni la pressione era così tanta e le aspettative così alte da spingermi a cercare…” riflette “...delle distrazioni. E non sempre buone, io ho perso me stesso molte volte in quel periodo”.
+Perché ci sentiamo in ritardo già a vent’anni, quando la vita è appena cominciata?
+{: .domanda}
 
-Cerco di unire i puntini, sovrapponendo la mia vita alla sua: quante volte mi sono sentita persa anch’io? E cos’altro mi attende, visto che sono ancora nel pieno dei miei vent’anni? Il pensiero mi fa paura, lo scaccio per non doverlo affrontare, pienamente consapevole del fatto che se per ognuno di noi esistesse una sentenza introduttiva la mia sarebbe “sono Beatrice, ho 23 anni e non ho mai imparato a stare al mio passo”. Che è la verità, perché non mi sono mai davvero abituata all’idea che ci siano delle scelte, delle strade e dei momenti giusti per ciascuno di noi, e per tutta la mia vita fino a questo momento non ho fatto altro che sentirmi indietro. Più sentivo di esserlo, anzi, più credevo di esserlo; la vita, però, non è una maratona, non esistono vincitori ma solo persone molto diverse fra loro e questo rende materialmente impossibile attuare un confronto. Comunque, se venire a patti con questo concetto fosse tanto semplice come sembra a quest’ora non staremmo qui ad interrogarci – o torturarci? forse rende meglio l’idea – sul perché il confronto con gli altri, alla fine, avvenga lo stesso.
+Mio cugino Stefano mi guarda, cerca di mettere insieme una risposta adatta a questa domanda, proprio lui che è sempre stato bravissimo con le parole. “Non lo so, Beatrì” dice alla fine, un po’ perplesso, “però mi ricordo, mi ricordo che a vent’anni la pressione era così tanta e le aspettative così alte da spingermi a cercare…” riflette “...delle distrazioni. E non sempre buone, io ho perso me stesso molte volte in quel periodo”.
+
+Cerco di unire i puntini, sovrapponendo la mia vita alla sua: quante volte mi sono sentita persa anch’io? E cos’altro mi attende, visto che sono ancora nel pieno dei miei vent’anni? Il pensiero mi fa paura, lo scaccio per non doverlo affrontare, pienamente consapevole del fatto che se per ognuno di noi esistesse una sentenza introduttiva la mia sarebbe “sono Beatrice, ho 23 anni e non ho mai imparato a stare al mio passo”. Che è la verità, perché non mi sono mai davvero abituata all’idea che ci siano delle scelte, delle strade e dei momenti giusti per ciascuno di noi, e per tutta la mia vita fino a questo momento non ho fatto altro che sentirmi indietro.
+
+Più sentivo di esserlo, anzi, più credevo di esserlo; la vita, però, non è una maratona, non esistono vincitori ma solo persone molto diverse fra loro e questo rende materialmente impossibile attuare un confronto. Comunque, se venire a patti con questo concetto fosse tanto semplice come sembra a quest’ora non staremmo qui ad interrogarci – o torturarci? forse rende meglio l’idea – sul perché il confronto con gli altri, alla fine, avvenga lo stesso.
 
 La conversazione con Ste scivola nel silenzio ma io so di cosa parlerei se qualcuno mi puntasse una pistola alla tempia e mi costringesse a farlo: la mia laurea e tutto ciò che le aveva fatto da sfondo. Premetto di essere convinta che ciascun individuo abbia una propria epifania, un momento che gli pianta ben bene i piedi in terra obbligandolo a confrontarsi con lo spaventoso mondo esterno: quel momento per me è stato la laurea. Non ho aperto gli occhi, come si dice, lasciando che filtrassero una verità sul mondo, ma ho aperto Instagram, più volte, e tornassi indietro ignorerei la mia solita beffarda curiosità.
 
