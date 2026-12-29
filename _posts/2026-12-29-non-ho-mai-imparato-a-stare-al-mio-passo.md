@@ -2,7 +2,6 @@
 title: "Non ho mai imparato a stare al mio passo"
 date: 2026-12-29
 tema: crescere
-estratto: "Perché ci sentiamo in ritardo già a vent’anni, quando la vita è appena cominciata?"
 canzone: "Bonnie Tyler — Total Eclipse of the Heart"
 canzone_link: ""
 ---
