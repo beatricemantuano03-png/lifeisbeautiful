@@ -36,7 +36,7 @@ layout: default
 
   <div class="lettera-corpo">
     {{ content }}
-    <p class="firma">Con affetto, Bea</p>
+    <p class="firma firma-corsivo">Bea</p>
   </div>
 
   {%- assign commenti = page.commenti | default: empty -%}
@@ -56,8 +56,8 @@ layout: default
       <input type="hidden" name="tipo" value="Commento">
       <input type="hidden" name="articolo" value="{{ page.title | escape }}">
       <input type="hidden" name="_subject" value="Nuovo commento a: {{ page.title | escape }}">
-      <div class="field"><label for="c-nome">Nome (o soprannome, se preferisci)</label><input class="input" id="c-nome" name="nome" placeholder="Anonimo"></div>
-      <div class="field"><label for="c-testo">Il tuo commento</label><textarea class="input" id="c-testo" name="commento" required placeholder="Scrivi con gentilezza, qui siamo al sicuro."></textarea></div>
+      <div class="field"><label for="c-nome">Nome (o soprannome, se preferisci)</label><input class="input" id="c-nome" name="nome"></div>
+      <div class="field"><label for="c-testo">Il tuo commento</label><textarea class="input" id="c-testo" name="commento" required></textarea></div>
       <div class="tra">
         <span class="soft piccolo-13">I commenti vengono letti da Bea prima di apparire.</span>
         <button class="btn btn-primary medio" type="submit">Pubblica</button>

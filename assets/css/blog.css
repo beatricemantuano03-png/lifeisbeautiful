@@ -239,6 +239,7 @@ main { flex: 1; }
 .titolo-chi { font-size: clamp(40px, 5.5vw, 60px); margin: 0; line-height: 1.05; }
 .chi-sono-corpo p { margin: 0 0 .6em; font-size: 19px; line-height: 1.7; text-wrap: pretty; }
 .chi-sono .firma { font-size: 24px; }
+.lettera-corpo .firma-corsivo { font-family: "Great Vibes", cursive; font-size: 44px; line-height: 1; text-align: right; margin-top: 8px; }
 
 /* ── Scrivimi ────────────────────────────────────────────────── */
 .scrivimi-box { background: var(--color-surface); border-radius: 40px; padding: 32px; display: flex; flex-direction: column; gap: 18px; }
