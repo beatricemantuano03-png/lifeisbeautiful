@@ -9,7 +9,7 @@ home: diario
 parte_di_sera: false
 
 # Mostrare il riquadro "Da ascoltare mentre leggi" negli articoli?
-mostra_canzone: true
+mostra_canzone: false
 
 # Codice del modulo Formspree (le lettere dopo /f/ nell'indirizzo che
 # ti dà Formspree, per esempio "xyzabcde"). Serve per ricevere per email
