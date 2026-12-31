@@ -30,7 +30,6 @@ mostra_te: true
         <a class="carta-umore" href="{{ p.url | relative_url }}">
           <span class="carta-umore-titolo">{{ p.title }}</span>
           <span class="soft piccolo-14">{{ p.estratto }}</span>
-          <span class="piccolo-soft">{% include minuti.html post=p %} min di lettura</span>
         </a>
         {% endif %}
       {% endfor %}
@@ -67,7 +66,7 @@ mostra_te: true
     <a class="nuova-lettera" href="{{ ultima.url | relative_url }}">
       <span class="occhiello">Nuovo articolo</span>
       <span class="nuova-lettera-titolo">{{ ultima.title }}</span>
-      <span class="piccolo-soft-13">{{ t_ultima.nome }} · {% include minuti.html post=ultima %} min di lettura</span>
+      <span class="piccolo-soft-13">{{ t_ultima.nome }}</span>
     </a>
     {% endif %}
   </div>

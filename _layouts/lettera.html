@@ -15,7 +15,7 @@ layout: default
   <header class="lettera-testa">
     <div class="riga-tag">
       {% include tag-tema.html tema=page.tema %}
-      <span class="soft piccolo-14">{% include data.html d=page.date %} · {% include minuti.html post=page %} min di lettura</span>
+      <span class="soft piccolo-14">{% include data.html d=page.date %}</span>
     </div>
     <h1>{{ page.title }}</h1>
     {% if page.estratto %}<p class="lettera-estratto">{{ page.estratto }}</p>{% endif %}
@@ -77,7 +77,6 @@ layout: default
       <a class="carta-correlata" href="{{ p.url | relative_url }}">
         {% include tag-tema.html tema=p.tema %}
         <span class="carta-correlata-titolo">{{ p.title }}</span>
-        <span class="piccolo-soft">{% include minuti.html post=p %} min</span>
       </a>
       {% endfor %}
     </div>
