@@ -1,5 +1,5 @@
 ---
-title: "Ma per quale motivo crediamo di dover meritare il riposo?"
+title: "Per quale motivo crediamo di dover meritare il riposo?"
 date: 2027-01-01
 tema: crescere
 ---
