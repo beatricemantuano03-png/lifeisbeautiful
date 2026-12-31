@@ -1,10 +1,16 @@
 ---
-title: "Homo invincibilis"
+title: "Ma per quale motivo crediamo di dover meritare il riposo?"
+nascondi_titolo: true
 date: 2027-01-01
 tema: crescere
 ---
 
-Anche questa mattina il risveglio è stato più difficile della mattina precedente, come procede da circa una settimana, precisamente da quando sono scesa in Calabria per le vacanze di Natale. Certo, se fossi una persona più disciplinata non perderei tutto il tempo che perdo sotto il piumone, ma preferisco pensare che se resto fra le coperte fino alle dieci del mattino è perché ne ho un bisogno fisiologico e anche perché, almeno un po’, me lo sono meritato. **Ma per quale motivo crediamo di dover meritare il riposo?** E, ancora peggio, perché sentiamo la necessità di giustificarci se allentiamo la presa sulla vita? Hanno provato a insegnarci in tutti i modi che l’obiettivo ultimo sia avere una vita piena di cose da fare, e questo è comprensibile e talvolta, purtroppo, non negoziabile, ma costruirne una in cui ci si rifiuti di ritagliare uno spazio per sé? In cui si arrivi a pensare di non averne bisogno, ché tanto non è così importante?
+Anche questa mattina il risveglio è stato più difficile della mattina precedente, come procede da circa una settimana, precisamente da quando sono scesa in Calabria per le vacanze di Natale. Certo, se fossi una persona più disciplinata non perderei tutto il tempo che perdo sotto il piumone, ma preferisco pensare che se resto fra le coperte fino alle dieci del mattino è perché ne ho un bisogno fisiologico e anche perché, almeno un po’, me lo sono meritato.
+
+Ma per quale motivo crediamo di dover meritare il riposo?
+{: .domanda}
+
+E, ancora peggio, perché sentiamo la necessità di giustificarci se allentiamo la presa sulla vita? Hanno provato a insegnarci in tutti i modi che l’obiettivo ultimo sia avere una vita piena di cose da fare, e questo è comprensibile e talvolta, purtroppo, non negoziabile, ma costruirne una in cui ci si rifiuti di ritagliare uno spazio per sé? In cui si arrivi a pensare di non averne bisogno, ché tanto non è così importante?
 
 Per quanto mi riguarda, indipendentemente da ciò che crediamo, con la graduale decadenza dell’idea tutta italiana di “vita lenta” è nata una nuova categoria di essere umano: *homo invincibilis*, il supereroe moderno, il cui unico, acerrimo nemico è il pensiero di dover rallentare. Che poi non è mica male fermarsi a guardare il paesaggio di tanto in tanto; mi rattrista pensare che alcune persone muoiano senza mai aver assaporato la bellezza di un tramonto, persone cui è bastato essere a conoscenza della sua inesorabilità.
 
