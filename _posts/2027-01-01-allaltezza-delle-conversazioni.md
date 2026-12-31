@@ -1,6 +1,6 @@
 ---
 title: "Perché ci capita di non sentirci all’altezza delle conversazioni che abbiamo?"
-date: 2027-01-01 01:00:00 +0100
+date: 2027-01-01 00:30:00 +0100
 tema: legami
 ---
 
