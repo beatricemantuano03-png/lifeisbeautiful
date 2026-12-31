@@ -1,6 +1,5 @@
 ---
 title: "Ma per quale motivo crediamo di dover meritare il riposo?"
-nascondi_titolo: true
 date: 2027-01-01
 tema: crescere
 ---
