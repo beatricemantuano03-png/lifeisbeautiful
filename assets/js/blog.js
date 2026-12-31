@@ -49,7 +49,6 @@
     var filtri = $$('[data-filtro]', archivio);
     var voci = $$('.voce-archivio', archivio);
     var mesi = $$('[data-mese]', archivio);
-    var conta = $('[data-conta]', archivio);
     var vuoto = $('[data-vuoto]', archivio);
     var temaScelto = 'tutti';
 
@@ -63,7 +62,6 @@
         if (ok) n++;
       });
       mesi.forEach(function (m) { m.hidden = !$$('.voce-archivio', m).some(function (v) { return !v.hidden; }); });
-      conta.textContent = n === 1 ? '1 articolo, scritto con cura.' : n + ' articoli, scritti con cura.';
       vuoto.hidden = n !== 0;
     };
 
