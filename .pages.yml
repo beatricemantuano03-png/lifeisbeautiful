@@ -5,7 +5,7 @@
 # (col dominio diventa semplicemente /assets/img).
 media:
   input: assets/img
-  output: /lifeisbeautiful/assets/img
+  output: /assets/img
 
 content:
   - name: articoli

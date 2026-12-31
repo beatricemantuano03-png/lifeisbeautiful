@@ -9,9 +9,9 @@ author: Beatrice Mantuano
 
 # Indirizzo del sito. Quando colleghi il tuo dominio, scrivilo in "url"
 # (per esempio https://www.lifeisbeautiful.it) e svuota "baseurl" (baseurl: "").
-url: ""
+url: "https://lifeisbeautifulblog.com"
 # Il nome del repository su GitHub, preceduto da una barra.
-baseurl: "/lifeisbeautiful"
+baseurl: ""
 
 timezone: Europe/Rome
 
